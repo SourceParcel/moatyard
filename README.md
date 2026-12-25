@@ -93,16 +93,18 @@ The quick start guide sets up the full installation in Docker, with sign-in and 
 
 One-time payment, no subscription.
 
-| License | Who can use it | Price at launch |
-|---|---|---|
-| **Company** | One company, any number of people and servers | $399 |
-| **Partner** | Your company and your clients. Install, host and rebrand it for them | $999 |
+| License | Who can use it | Price at launch | |
+|---|---|---|---|
+| **Company** | One company, any number of people and servers | $399 | [Buy](https://buy.polar.sh/polar_cl_pvhnERExJF4XH0Xh2PtZmvK7yPu9jlrqTRqBr4cysKd) |
+| **Partner** | Your company and your clients. Install, host and rebrand it for them | $999 | [Buy](https://buy.polar.sh/polar_cl_6YSsmPHx2t8SsX4l8lPP2MJOEAU2Jx5FBEhsf33ThXc) |
 
-Every update is free for as long as the product is sold. You may change anything. You may not resell or publish the source code, or offer it to others as a starter kit. The full text is in [EULA.md](EULA.md).
+Both licenses come with the same files. Every update is free for as long as the product is sold. You may change anything. You may not resell or publish the source code, or offer it to others as a starter kit. The full text is in [EULA.md](EULA.md).
 
 ## Where to buy
 
-The store opens soon. The link will be here. This repository is the product page: it holds the description and
-the screenshots, not the source code.
+Use the links in the table above. You pay through [Polar](https://polar.sh) and then download the ZIP archive. If you
+have ordered here before, Polar first sends a sign-in code to your email.
+
+This repository is the product page: it holds the description and the screenshots, not the source code.
 
 Questions: sourceparcel@gmail.com
